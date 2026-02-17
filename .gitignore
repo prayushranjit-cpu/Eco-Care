@@ -357,8 +357,13 @@ paket-files/
 # BizTalk build output
 *.btp.cs
 *.btm.cs
-*.odx.cs
+*.odx.cs    
 *.xsd.cs
+.next
+node_modules
+.env
+dist
+
 
 # OpenCover UI analysis results
 OpenCover/
